@@ -1,0 +1,7 @@
+no-sql Document Based Database->work in documment 
+Strong Support for Aggregation pipes
+Works on BSon format -> store in Data in Bson format 
+Best for Node Application 
+
+
+Collection -"users"

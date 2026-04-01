@@ -1,0 +1,3 @@
+scheme -> Define the structure
+scheme - model
+using Model we do CURD operation 
